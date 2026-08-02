@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is CodeAlpha?",
+    "answer": "CodeAlpha is an organization that offers internship programs in fields like Artificial Intelligence, Web Development, and more, giving students hands-on project experience."
+  },
+  {
+    "question": "How do I apply for the internship?",
+    "answer": "You can apply for the internship through the official CodeAlpha website or the link shared with you after your application was accepted."
+  },
+  {
+    "question": "What is the duration of the internship?",
+    "answer": "The internship duration is usually mentioned in your offer letter or welcome email, and typically ranges from a few weeks to a month."
+  },
+  {
+    "question": "How many tasks do I need to complete?",
+    "answer": "You need to complete a minimum of two or three tasks out of the four listed for your domain to be eligible for the completion certificate."
+  },
+  {
+    "question": "Where do I submit my completed tasks?",
+    "answer": "You must submit your completed tasks using the submission form shared in your respective WhatsApp group."
+  },
+  {
+    "question": "Do I need to upload my code to GitHub?",
+    "answer": "Yes, you need to upload your complete source code to GitHub in a repository named CodeAlpha_ProjectName."
+  },
+  {
+    "question": "Is a certificate provided after the internship?",
+    "answer": "Yes, a certificate is provided if you complete the minimum required number of tasks and follow all the internship guidelines."
+  },
+  {
+    "question": "What if I only complete one task?",
+    "answer": "If you submit only one task, it will be considered incomplete and a certificate will not be issued in that case."
+  },
+  {
+    "question": "How can I contact CodeAlpha for support?",
+    "answer": "You can contact CodeAlpha via WhatsApp at +91 9336576683 or email at services@codealpha.tech or services.codealpha@gmail.com."
+  },
+  {
+    "question": "Do I need to post about my internship on LinkedIn?",
+    "answer": "Yes, you should share your internship status on LinkedIn and tag @CodeAlpha, and later post a video explanation of your project with the GitHub repo link."
+  }
+]
